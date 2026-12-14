@@ -30,7 +30,8 @@ export function xmlFeed(url: string, root: RegExp, contentType: string) {
       response.setHeader('X-Content-Type-Options', 'nosniff')
       response.setHeader('Cache-Control', 'public, max-age=60')
       response.end(request.method === 'HEAD' ? undefined : xml)
-    } catch {
+    } catch (error) {
+      console.error('Public feed request failed', new URL(url).hostname, error)
       response.statusCode = 502
       response.end('The feed is temporarily unavailable.')
     }
