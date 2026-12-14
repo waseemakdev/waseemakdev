@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { xmlFeed } from '../server/xmlFeed'
-import { mediumUsername } from '../src/description'
+import { xmlFeed } from '../server/xmlFeed.js'
+import { mediumUsername } from '../src/description.js'
 
 export function mediumFeed(username: string | undefined) {
   const handle = username?.trim().replace(/^@/, '')
