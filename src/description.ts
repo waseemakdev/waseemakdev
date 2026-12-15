@@ -66,10 +66,6 @@ export const skills = [
 
 export const experience = [
    { company: 'Solutions Soft', role: 'AI Developer', period: 'December 2025 – May 2026', description: 'AI engineer focused on building retrieval-augmented generation solutions that connect large language models to business data.
-•	Developed RAG pipelines using LangChain, LangGraph and pgvector to answer questions from internal business documents.
-•	Built document ingestion, chunking and embedding workflows for PDFs, text files and knowledge-base content.
-•	Integrated LLMs such as OpenAI GPT and Anthropic Claude into business applications through FastAPI REST APIs.
-•	Improved answer relevance through prompt engineering, chunk-size tuning and metadata filtering. 
 ' },
   { company: 'Solutions Soft', role: 'Flutter Developer', period: 'January 2025 – November 2025', description: 'Built cross-platform Android and iOS features in Flutter, integrated REST APIs, and implemented state management for responsive, maintainable apps.' },
   { company: 'Tech Soft', role: 'Flutter Developer', period: 'April 2024 – May 2024', description: 'Developed responsive Flutter interfaces and integrated REST APIs and state management for cross-platform mobile apps.' },
