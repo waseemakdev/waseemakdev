@@ -56,10 +56,13 @@ export function ResumePage() {
     </section>
     <section className="timeline-section" aria-labelledby="experience-heading">
       <h2 id="experience-heading"><span className="tile" aria-hidden="true">▣</span> Professional Experience</h2>
-      <ol className="timeline">{experience.map((job) => <li key={job.company}>
+      <ol className="timeline">{experience.map((job) => <li key={`${job.company}-${job.period}`}>
         <h3>{job.role} · {job.company}</h3>
         <p className="period">{job.period}</p>
         <p>{job.description}</p>
+        {job.highlights?.length ? <ul className="experience-highlights">
+          {job.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+        </ul> : null}
       </li>)}</ol>
     </section>
     <section className="section" aria-labelledby="skills-heading">
